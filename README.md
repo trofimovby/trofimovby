@@ -1,24 +1,13 @@
-# 👋 About Me
+![Alexander Trofimov](./banner.svg)
 
-Hi! My name is Sasha, and I'm a Python backend developer with experience in building server-side solutions. My main focus is on API development, working with databases, and leveraging microservices architecture. I strive to write clean, maintainable code and follow best practices in development.
+DevOps engineer working at the intersection of infrastructure, automation, and artificial intelligence.
 
-### 🛠️ Tech Stack
+I build engineering solutions, automate complex processes, and integrate modern AI technologies into software development.
 
-| **Category**             | **Technologies**                                          |
-|--------------------------|-----------------------------------------------------------|
-| 💻 **Programming Languages** | Python, SQL                                              |
-| 🧰 **Frameworks & Libraries** | FastAPI, Flask, Django                                   |
-| 🗄️ **Databases**         | PostgreSQL, MySQL, MongoDB                                |
-| ⚙️ **DevOps & Containerization** | Docker, Kubernetes, Nginx                              |
-| ✅ **Testing**            | pytest, unittest                                          |
-| 🌐 **APIs & Integrations** | REST, GraphQL                                            |
+[Telegram](https://t.me/YOUR_USERNAME)
 
-### 📚 Currently Learning:
-- Microservices architecture
-- Asynchronous programming (AsyncIO, Aiohttp)
-- Cloud technologies (AWS, GCP)
-- CI/CD pipelines and automation
+---
 
-### 📫 How to reach me:
-- LinkedIn: [https://www.linkedin.com/in/trofimovby/](https://www.linkedin.com/in/trofimovby/)
-- Email: [ftreder79@gmail.com](mailto:ftreder79@gmail.com)
+<p align="center">
+  <sub>Build smarter. Engineer better.</sub>
+</p>
